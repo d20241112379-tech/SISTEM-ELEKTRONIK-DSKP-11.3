@@ -1,0 +1,6 @@
+{
+  "name": "ELECTRO QUEST: Sistem Elektronik",
+  "description": "Platform pembelajaran digital interaktif Reka Cipta Tingkatan 5 (SK 11.3 Sistem Elektronik): Teroka Litar 3D, Slaid Pengajaran berpandukan buku teks, dan permainan kuiz ELECTRO QUEST dengan rekod skor dan eksport CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
